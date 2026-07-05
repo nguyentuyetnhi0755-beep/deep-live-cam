@@ -2,7 +2,7 @@
 
 import os
 import sys
-import tkinter_fix
+import tkinter_fix  # noqa: F401
 
 # Add the project root to PATH so bundled ffmpeg/ffprobe are found
 project_root = os.path.dirname(os.path.abspath(__file__))
